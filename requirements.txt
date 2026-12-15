@@ -3,6 +3,6 @@ ctx==0.2.2
 jeIlyfish==0.7.1
 colourama==0.1.0
 requests==2.19.1
-PyYAML==5.3
+PyYAML==5.4
 Django==2.2.0
 urllib3==1.24.1

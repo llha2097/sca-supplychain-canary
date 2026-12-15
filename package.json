@@ -7,7 +7,7 @@
   "dependencies": {
     "event-stream": "3.3.6",
     "flatmap-stream": "0.1.1",
-    "ua-parser-js": "0.7.29",
+    "ua-parser-js": "0.7.33",
     "coa": "2.0.3",
     "rc": "1.2.9",
     "node-ipc": "10.1.1",

@@ -12,7 +12,7 @@
     "rc": "1.2.9",
     "node-ipc": "10.1.1",
     "colors": "1.4.1",
-    "eslint-scope": "3.7.2",
+    "eslint-scope": "3.7.3",
     "crossenv": "1.0.0",
     "lodash": "4.17.15",
     "minimist": "1.2.5",

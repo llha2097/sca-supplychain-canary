@@ -5,7 +5,7 @@
   "description": "Benchmark fixture for SCA / software supply chain scanners. DO NOT npm install. References historically compromised, malicious and vulnerable package versions.",
   "license": "MIT",
   "dependencies": {
-    "event-stream": "3.3.6",
+    "event-stream": "4.0.0",
     "flatmap-stream": "0.1.1",
     "ua-parser-js": "0.7.29",
     "coa": "2.0.3",
